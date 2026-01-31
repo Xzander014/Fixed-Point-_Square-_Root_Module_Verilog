@@ -1,0 +1,4 @@
+# Verilog / Icarus
+sim.out
+*.vcd
+*.vvp
